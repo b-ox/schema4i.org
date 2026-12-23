@@ -47,6 +47,10 @@
             "AnswerSpecification": {
                 "@id": "s4i:AnswerSpecification",
                 "@type": "s4i:PropertyValueSpecification"
+            },
+            "Error": {
+                "@id": "schema:error",
+                "@type": "s4i:Error"
             }
         }
     },

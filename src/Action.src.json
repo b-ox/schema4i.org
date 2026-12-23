@@ -33,7 +33,8 @@
             { "@id": "http://schema4i.org/Organization" }
         ],
         "Error": [
-            { "@id": "http://schema4i.org/Thing" }
+            { "@id": "http://schema4i.org/Thing" },
+            { "@id": "http://schema4i.org/Error" }
         ],
         "Object": [
             { "@id": "http://schema4i.org/Thing" }
